@@ -19,6 +19,7 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 .check{background:#fff;padding:34px;margin-top:60px;border-top:4px solid var(--red)}.check h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.check ul{padding-left:22px;margin:18px 0 0;display:grid;gap:9px}.download{background:var(--dark);color:white;padding:44px;margin-top:28px}.download h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.download p{max-width:640px;margin:0 0 22px;color:#e3e3e3}footer{padding:28px 0;font-size:13px;color:#666}
 .workspace{margin-top:0}.workspace+.section-title{margin-top:72px}.workspace-lead{max-width:740px;margin:-8px 0 26px}.workspace-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}.editor,.preview-shell{background:#fff;border:1px solid var(--line);padding:26px}.editor h3{margin:28px 0 14px;font-size:21px}.editor h3:first-child{margin-top:0}.field{display:block;margin:0 0 16px}.field span{display:block;font-weight:700;font-size:15px;margin-bottom:6px}.field small{display:block;color:#575757;font-size:13px;margin:0 0 7px}.field input,.field textarea{display:block;width:100%;border:1px solid #aaa;background:#fff;color:var(--ink);border-radius:4px;padding:11px 12px;font:16px/1.45 HelveticaNeueCyr,Arial,sans-serif}.field textarea{min-height:84px;resize:vertical}.field input:focus,.field textarea:focus{outline:2px solid var(--red);outline-offset:1px}.project{padding:18px 0;border-top:1px solid var(--line)}.project h4{margin:0 0 15px;font-size:18px}.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.button-secondary{background:#fff;border:1px solid var(--dark);border-radius:6px;padding:13px 18px;font:700 15px HelveticaNeueCyr,Arial;cursor:pointer}.button-secondary:hover{background:#f3f3f1}.editor-note{font-size:13px;color:#555;margin:12px 0 0}.preview-shell{position:sticky;top:18px;background:#e8e8e4}.preview-title{font-size:14px;font-weight:700;margin:0 0 12px}.resume-preview{background:#fff;min-height:590px;padding:32px;box-shadow:0 3px 14px #00000014;color:#222;font:14px/1.48 Arial,sans-serif;overflow-wrap:anywhere}.resume-preview h2{font:700 25px/1.15 Arial,sans-serif;margin:0 0 4px}.resume-preview .role{font-size:16px;margin:0 0 4px}.resume-preview .contact{font-size:12px;color:#444;margin:0 0 22px}.resume-preview h3{font:700 13px/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:22px 0 9px;border-bottom:1px solid #777;padding-bottom:5px}.resume-preview p{margin:0 0 9px;white-space:pre-wrap}.resume-preview .job{margin:14px 0 0}.resume-preview .job b{display:block}.resume-preview .job .period{color:#555;font-size:12px}.resume-preview .bullet{padding-left:17px;position:relative}.resume-preview .bullet:before{content:'•';position:absolute;left:2px}.placeholder{color:#777!important}.save-bar{background:var(--dark);color:#fff;padding:34px;margin-top:25px}.save-bar h2{font:500 clamp(27px,4vw,38px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.save-bar p{margin:0 0 20px;max-width:680px}.save-bar .status{color:#fff;margin:12px 0 0;font-size:14px}.save-bar .status:empty{display:none}
 .mast{position:sticky;top:0;z-index:10}.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}.download-top{background:var(--red);color:#fff;border:0;border-radius:4px;padding:11px 16px;font:700 15px HelveticaNeueCyr,Arial,sans-serif;cursor:pointer;white-space:nowrap}.download-top:hover{background:#c91019}.download-top:focus-visible{outline:3px solid #ff7b82;outline-offset:3px}
+.experience-entry{border-top:1px solid var(--line);padding:16px 0 4px}.experience-entry h4{margin:0 0 14px;font-size:17px}.experience-entry .remove-entry{margin:0 0 12px}.editor #addExperience{margin:4px 10px 12px 0}
 @media(max-width:850px){.workspace-grid{grid-template-columns:1fr}.preview-shell{position:static}}
 @media(max-width:600px){.mast{padding:14px 0}.mast img{width:142px}.download-top{font-size:13px;padding:10px 12px}.hero{padding:22px 0 26px}.hero h1{font-size:34px}.intro{font-size:17px;margin:14px 0 16px}.hero ul{gap:6px;font-size:15px}.hero .cta{margin-top:20px;padding:13px 18px}.step{grid-template-columns:50px 1fr;gap:10px}.number{font-size:32px}.check,.download{padding:24px}.cta{width:100%}main{padding:28px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -37,20 +38,24 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <main><div class="wrap">
 <section class="workspace" id="workspace">
 <h2 class="section-title">Заполните резюме</h2>
-<p class="workspace-lead">Укажите роль, навыки из вакансии и результат работы. Рядом появится готовое резюме.</p>
+<p class="workspace-lead">Укажите роль, навыки из вакансии и результаты работы. Рядом появится готовое резюме.</p>
 <div class="workspace-grid"><div class="editor">
 <h3>Роль и навыки</h3>
-<label class="field"><span>На какую должность претендуете?</span><small>Напишите должность, на которую хотите откликаться. Если хотите перейти на роль выше, укажите её, а не свою текущую должность.</small><input id="role" placeholder="Операционный директор"></label>
+<label class="field"><span>Должность, на которую вы претендуете</span><small>Если хотите роль выше текущей, напишите её.</small><input id="role" placeholder="Например, финансовый директор"></label>
 <label class="field"><span>Какие навыки из вакансии у вас есть?</span><small>Возьмите навыки из первых пунктов вакансии, которые у вас есть. Ниже покажите, в каких задачах вы их применяли.</small><textarea id="skills" placeholder="Финансовое планирование, управление командой"></textarea></label>
 <label class="field"><span>Имя и фамилия</span><input id="person" autocomplete="name" placeholder="Имя Фамилия"></label>
 <label class="field"><span>Контакты</span><input id="contact" placeholder="Город · телефон · почта"></label>
-<h3>Один пример из опыта</h3>
-<label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · руководитель направления · 2022–2026"></label>
-<label class="field"><span>Результаты</span><small>Напишите в цифрах, что изменилось благодаря вам. Подумайте: если бы вы этого не сделали, что ухудшилось бы для компании?</small><textarea id="result" placeholder="Автоматизировала сбор данных и сократила подготовку отчёта с 10 до 3 дней"></textarea></label>
+<h3>Примеры из опыта</h3>
+<div id="experienceEntries">
+<div class="experience-entry"><h4>Пример 1</h4>
+<label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · операционный директор · 2022–2026"></label>
+<label class="field"><span>Результаты</span><small>Напишите в цифрах, что изменилось благодаря вам. Подумайте: если бы вы этого не сделали, что ухудшилось бы для компании?</small><textarea id="result" placeholder="Перестроила работу пяти направлений и сократила операционные расходы на 18% за год"></textarea></label>
+</div></div>
+<button class="button-secondary" id="addExperience" type="button">Добавить пример из опыта</button>
 <button class="button-secondary" id="clear" type="button">Очистить мои данные</button>
 <p class="editor-note">Черновик хранится только в этом браузере. Его можно удалить кнопкой выше.</p>
 </div>
-<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div class="job"><b id="pvJob" class="placeholder">Компания · должность · годы</b><p class="bullet placeholder" id="pvBullet">Ваш результат в цифрах.</p></div></article></div>
+<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div id="pvExperience"><div class="job"><b class="placeholder">Компания · должность · годы</b><p class="bullet placeholder">Ваш результат в цифрах.</p></div></div></article></div>
 </div></section>
 <section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подходят к вашему опыту.</li><li>В результате видно, что изменилось благодаря вам.</li></ul></section>
 <section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Пустой шаблон или заполненное резюме скачается одним нажатием.</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
@@ -61,23 +66,47 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 const ids=['role','skills','person','contact','job','result'];
 const el=id=>document.getElementById(id),val=id=>el(id).value.trim();
 const storageKey='synergy-resume-draft';
-function save(){try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(ids.map(id=>[id,el(id).value]))))}catch(e){}}
+const extraEntries=()=>[...document.querySelectorAll('.experience-entry.extra')];
+const entries=()=>[{job:val('job'),result:val('result')},...extraEntries().map(node=>({job:node.querySelector('.extra-job').value.trim(),result:node.querySelector('.extra-result').value.trim()}))];
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({...Object.fromEntries(ids.map(id=>[id,el(id).value])),experiences:entries().slice(1)}))}catch(e){}}
 function setText(id,text,fallback){const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)}
-function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSkills',val('skills'),'Навыки из вакансии.');setText('pvJob',val('job'),'Компания · должность · годы');setText('pvBullet',val('result'),'Ваш результат в цифрах.')}
+function activeEntries(){return entries().filter(item=>item.job||item.result)}
+function render(){
+ setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSkills',val('skills'),'Навыки из вакансии.');
+ const list=activeEntries();if(!list.length)list.push({job:'',result:''});
+ el('pvExperience').replaceChildren(...list.map(item=>{
+  const row=document.createElement('div'),job=document.createElement('b'),result=document.createElement('p');row.className='job';
+  job.textContent=item.job||'Компания · должность · годы';job.classList.toggle('placeholder',!item.job);
+  result.textContent=item.result||'Ваш результат в цифрах.';result.className='bullet'+(item.result?'':' placeholder');
+  row.append(job,result);return row;
+ }));
+}
+function addExperience(item={}){
+ const row=document.createElement('div');row.className='experience-entry extra';
+ row.innerHTML='<h4></h4><label class="field"><span>Компания, должность и период</span><input class="extra-job" placeholder="Компания · должность · годы"></label><label class="field"><span>Результаты</span><textarea class="extra-result" placeholder="Что вы изменили и какой результат получили"></textarea></label><button class="button-secondary remove-entry" type="button">Удалить пример</button>';
+ row.querySelector('.extra-job').value=typeof item.job==='string'?item.job:'';
+ row.querySelector('.extra-result').value=typeof item.result==='string'?item.result:'';
+ row.querySelectorAll('input,textarea').forEach(node=>node.addEventListener('input',()=>{save();render()}));
+ row.querySelector('.remove-entry').addEventListener('click',()=>{row.remove();numberEntries();save();render()});
+ el('experienceEntries').append(row);numberEntries();return row;
+}
+function numberEntries(){[...document.querySelectorAll('.experience-entry h4')].forEach((node,index)=>node.textContent='Пример '+(index+1))}
 ids.forEach(id=>el(id).addEventListener('input',()=>{save();render()}));
-el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem(storageKey);render();el('status').textContent='Данные удалены.'});
+el('addExperience').addEventListener('click',()=>{const row=addExperience();save();render();row.querySelector('.extra-job').focus()});
+el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');extraEntries().forEach(node=>node.remove());localStorage.removeItem(storageKey);render();el('status').textContent='Данные удалены.'});
 function downloadPdf(){
- const name=val('person')||'Имя Фамилия',role=val('role')||'Целевая должность',contact=val('contact')||'Город · телефон · почта',skills=val('skills')||'Навыки из вакансии',job=val('job')||'Компания · должность · годы',result=val('result')||'Результаты работы';
+ const name=val('person')||'Имя Фамилия',role=val('role')||'Целевая должность',contact=val('contact')||'Город · телефон · почта',skills=val('skills')||'Навыки из вакансии';
+ const experience=activeEntries();if(!experience.length)experience.push({job:'Компания · должность · годы',result:'Результаты работы'});
  const doc={pageSize:'A4',pageMargins:[48,52,48,52],content:[
   {text:name,style:'name'},{text:role,style:'role'},{text:contact,style:'contact'},
   {text:'КЛЮЧЕВЫЕ НАВЫКИ',style:'section'},{text:skills,margin:[0,0,0,16]},
-  {text:'ОПЫТ И РЕЗУЛЬТАТЫ',style:'section'},{text:job,bold:true,margin:[0,0,0,8]},
-  {ul:[result]}
+  {text:'ОПЫТ И РЕЗУЛЬТАТЫ',style:'section'},
+  ...experience.flatMap(item=>[{text:item.job||'Компания · должность · годы',bold:true,margin:[0,0,0,8]},{ul:[item.result||'Результаты работы'],margin:[0,0,0,14]}])
  ],styles:{name:{fontSize:21,bold:true,margin:[0,0,0,4]},role:{fontSize:13,margin:[0,0,0,3]},contact:{fontSize:10,color:'#555555',margin:[0,0,0,18]},section:{fontSize:11,bold:true,margin:[0,8,0,10]}},defaultStyle:{font:'Roboto',fontSize:11,lineHeight:1.28,color:'#222222'}};
  try{pdfMake.createPdf(doc).download('resume.pdf');el('status').textContent='PDF скачивается.'}catch(e){el('status').textContent='Не удалось создать PDF. Обновите страницу и попробуйте ещё раз.'}
 }
 el('printResume').addEventListener('click',downloadPdf);el('printFloating').addEventListener('click',downloadPdf);
-try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,result:draft.result1};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value})}catch(e){}render();
+try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,result:draft.result1};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value});if(Array.isArray(draft.experiences))draft.experiences.forEach(item=>addExperience(item))}catch(e){}render();
 </script>
 </body>
 </html>
