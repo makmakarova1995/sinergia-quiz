@@ -18,27 +18,26 @@ a{color:inherit}.wrap{width:min(100% - 40px,1040px);margin:auto}.mast{background
 main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:26px}.steps{display:grid;gap:0;max-width:880px}.step{display:grid;grid-template-columns:74px 1fr;gap:18px;border-top:1px solid var(--line);padding:26px 0}.step:last-child{border-bottom:1px solid var(--line)}.number{font:500 42px/1 Druk,Arial,sans-serif;color:var(--red)}h2{font-size:23px;line-height:1.2;margin:0 0 10px}.step p{margin:0 0 12px}.step p:last-child{margin:0}.prompt{background:#fff;border-left:4px solid var(--red);padding:16px 18px;font-weight:700;margin-top:12px!important}
 .check{background:#fff;padding:34px;margin-top:60px;border-top:4px solid var(--red)}.check h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.check ul{padding-left:22px;margin:18px 0 0;display:grid;gap:9px}.download{background:var(--dark);color:white;padding:44px;margin-top:28px}.download h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.download p{max-width:640px;margin:0 0 22px;color:#e3e3e3}footer{padding:28px 0;font-size:13px;color:#666}
 .workspace{margin-top:0}.workspace+.section-title{margin-top:72px}.workspace-lead{max-width:740px;margin:-8px 0 26px}.workspace-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}.editor,.preview-shell{background:#fff;border:1px solid var(--line);padding:26px}.editor h3{margin:28px 0 14px;font-size:21px}.editor h3:first-child{margin-top:0}.field{display:block;margin:0 0 16px}.field span{display:block;font-weight:700;font-size:15px;margin-bottom:6px}.field small{display:block;color:#575757;font-size:13px;margin:0 0 7px}.field input,.field textarea{display:block;width:100%;border:1px solid #aaa;background:#fff;color:var(--ink);border-radius:4px;padding:11px 12px;font:16px/1.45 HelveticaNeueCyr,Arial,sans-serif}.field textarea{min-height:84px;resize:vertical}.field input:focus,.field textarea:focus{outline:2px solid var(--red);outline-offset:1px}.project{padding:18px 0;border-top:1px solid var(--line)}.project h4{margin:0 0 15px;font-size:18px}.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.button-secondary{background:#fff;border:1px solid var(--dark);border-radius:6px;padding:13px 18px;font:700 15px HelveticaNeueCyr,Arial;cursor:pointer}.button-secondary:hover{background:#f3f3f1}.editor-note{font-size:13px;color:#555;margin:12px 0 0}.preview-shell{position:sticky;top:18px;background:#e8e8e4}.preview-title{font-size:14px;font-weight:700;margin:0 0 12px}.resume-preview{background:#fff;min-height:590px;padding:32px;box-shadow:0 3px 14px #00000014;color:#222;font:14px/1.48 Arial,sans-serif;overflow-wrap:anywhere}.resume-preview h2{font:700 25px/1.15 Arial,sans-serif;margin:0 0 4px}.resume-preview .role{font-size:16px;margin:0 0 4px}.resume-preview .contact{font-size:12px;color:#444;margin:0 0 22px}.resume-preview h3{font:700 13px/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:22px 0 9px;border-bottom:1px solid #777;padding-bottom:5px}.resume-preview p{margin:0 0 9px;white-space:pre-wrap}.resume-preview .job{margin:14px 0 0}.resume-preview .job b{display:block}.resume-preview .job .period{color:#555;font-size:12px}.resume-preview .bullet{padding-left:17px;position:relative}.resume-preview .bullet:before{content:'•';position:absolute;left:2px}.placeholder{color:#777!important}.save-bar{background:var(--dark);color:#fff;padding:34px;margin-top:25px}.save-bar h2{font:500 clamp(27px,4vw,38px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.save-bar p{margin:0 0 20px;max-width:680px}.save-bar .status{color:#fff;margin:12px 0 0;font-size:14px}.save-bar .status:empty{display:none}
-.download-float{position:fixed;right:20px;bottom:20px;z-index:5;box-shadow:0 5px 22px #0004}body{padding-bottom:72px}
+.mast{position:sticky;top:0;z-index:10}.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}.download-top{background:var(--red);color:#fff;border:0;border-radius:4px;padding:11px 16px;font:700 15px HelveticaNeueCyr,Arial,sans-serif;cursor:pointer;white-space:nowrap}.download-top:hover{background:#c91019}.download-top:focus-visible{outline:3px solid #ff7b82;outline-offset:3px}
 @media(max-width:850px){.workspace-grid{grid-template-columns:1fr}.preview-shell{position:static}}
-@media print{@page{size:A4;margin:16mm}body{background:#fff;padding:0}.mast,.hero,main>.wrap>.section-title,main>.wrap>.steps,.workspace>h2,.workspace-lead,.editor,.preview-title,.check,.save-bar,.download-float,footer{display:none!important}main{padding:0}.wrap{width:auto;max-width:none}.workspace{margin:0}.workspace-grid{display:block}.preview-shell{border:0;background:#fff;padding:0}.resume-preview{box-shadow:none;padding:0;min-height:0;font-size:11pt}.resume-preview h2{font-size:22pt}.resume-preview h3{break-after:avoid}.resume-preview .job{break-inside:avoid}}
-@media(max-width:600px){.hero{padding:22px 0 26px}.hero h1{font-size:34px}.intro{font-size:17px;margin:14px 0 16px}.hero ul{gap:6px;font-size:15px}.hero .cta{margin-top:20px;padding:13px 18px}.step{grid-template-columns:50px 1fr;gap:10px}.number{font-size:32px}.check,.download{padding:24px}.cta{width:100%}main{padding:28px 0}.download-float{left:16px;right:16px;bottom:12px}}
+@media(max-width:600px){.mast{padding:14px 0}.mast img{width:142px}.download-top{font-size:13px;padding:10px 12px}.hero{padding:22px 0 26px}.hero h1{font-size:34px}.intro{font-size:17px;margin:14px 0 16px}.hero ul{gap:6px;font-size:15px}.hero .cta{margin-top:20px;padding:13px 18px}.step{grid-template-columns:50px 1fr;gap:10px}.number{font-size:32px}.check,.download{padding:24px}.cta{width:100%}main{padding:28px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap"><img src="assets/brand/synergy-business-school-inversion.svg" alt="Школа бизнеса Синергия"></div></header>
+<header class="mast"><div class="wrap"><img src="assets/brand/synergy-business-school-inversion.svg" alt="Школа бизнеса Синергия"><button class="download-top" id="printFloating" type="button">Скачать PDF</button></div></header>
 <section class="hero"><div class="wrap">
 <h1>Сделайте опыт продающим в резюме</h1>
 <p class="intro">За несколько минут покажите в резюме роль, навыки и результат своей работы.</p>
 <ul>
 <li>Назовите должность и навыки из вакансии.</li>
-<li>Опишите задачу, свои действия и результат.</li>
+<li>Покажите свой результат в цифрах.</li>
 </ul>
 </div></section>
 <main><div class="wrap">
 <section class="workspace" id="workspace">
 <h2 class="section-title">Заполните резюме</h2>
-<p class="workspace-lead">Укажите роль, нужные навыки и один сильный результат. Резюме соберётся рядом с полями. Текст можно поправить перед скачиванием.</p>
+<p class="workspace-lead">Укажите роль, навыки из вакансии и результат работы. Рядом появится готовое резюме.</p>
 <div class="workspace-grid"><div class="editor">
 <h3>Роль и навыки</h3>
 <label class="field"><span>На какую должность претендуете?</span><input id="role" placeholder="Операционный директор"></label>
@@ -47,35 +46,38 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <label class="field"><span>Контакты</span><input id="contact" placeholder="Город · телефон · почта"></label>
 <h3>Один пример из опыта</h3>
 <label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · руководитель направления · 2022–2026"></label>
-<label class="field"><span>Какая задача стояла?</span><textarea id="task" placeholder="Сократить время подготовки отчёта"></textarea></label>
-<label class="field"><span>Что сделали и какими инструментами?</span><textarea id="actionTools" placeholder="Перестроила процесс с помощью BI-системы"></textarea></label>
-<label class="field"><span>Что изменилось?</span><small>Укажите цифру или другой проверяемый результат. Не придумывайте её.</small><textarea id="result" placeholder="Отчёт стал готов за 3 дня вместо 10"></textarea></label>
-<h3>Поправьте готовые формулировки</h3>
-<label class="field"><span>Коротко о себе</span><textarea id="summaryFinal"></textarea></label>
-<label class="field"><span>Результат для раздела «Опыт»</span><textarea id="bulletFinal"></textarea></label>
+<label class="field"><span>Результаты</span><small>Напишите в цифрах, что изменилось благодаря вам. Подумайте: если бы вы этого не сделали, что ухудшилось бы для компании?</small><textarea id="result" placeholder="Сократила срок подготовки отчёта с 10 до 3 дней"></textarea></label>
 <button class="button-secondary" id="clear" type="button">Очистить мои данные</button>
 <p class="editor-note">Черновик хранится только в этом браузере. Его можно удалить кнопкой выше.</p>
 </div>
-<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>О себе</h3><p id="pvSummary" class="placeholder">Коротко о себе и своей роли.</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки, подтверждённые опытом.</p><h3>Опыт и результаты</h3><div class="job"><b id="pvJob" class="placeholder">Компания · должность · годы</b><p class="bullet placeholder" id="pvBullet">Задача, действия, инструменты и результат.</p></div></article></div>
+<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div class="job"><b id="pvJob" class="placeholder">Компания · должность · годы</b><p class="bullet placeholder" id="pvBullet">Ваш результат в цифрах.</p></div></article></div>
 </div></section>
-<section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подтверждаются вашим опытом.</li><li>В результате видны ваши действия и их эффект.</li></ul></section>
-<section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Скачайте пустой шаблон или заполненное резюме. В окне печати выберите «Сохранить как PDF».</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подходят к вашему опыту.</li><li>В результате видно, что изменилось благодаря вам.</li></ul></section>
+<section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Пустой шаблон или заполненное резюме скачается одним нажатием.</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
 </div></main>
-<button class="cta download-float" id="printFloating" type="button">Скачать резюме в PDF</button>
+<script src="assets/vendor/pdfmake.min.js"></script>
+<script src="assets/vendor/vfs_fonts.js"></script>
 <script>
-const ids=['role','skills','person','contact','job','task','actionTools','result','summaryFinal','bulletFinal'];
+const ids=['role','skills','person','contact','job','result'];
 const el=id=>document.getElementById(id),val=id=>el(id).value.trim();
-const storageKey='synergy-resume-draft';let manualSummary=false,manualBullet=false;
+const storageKey='synergy-resume-draft';
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(ids.map(id=>[id,el(id).value]))))}catch(e){}}
 function setText(id,text,fallback){const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)}
-function suggest(){if(!manualSummary){el('summaryFinal').value=[val('role'),val('skills')?'Навыки: '+val('skills'):''].filter(Boolean).join('. ').replace(/[.\s]+$/,'')+(val('role')||val('skills')?'.':'')}
-if(!manualBullet){el('bulletFinal').value=[val('task')?'Задача: '+val('task'):'',val('actionTools')?'Мои действия и инструменты: '+val('actionTools'):'',val('result')?'Результат: '+val('result'):''].map(x=>x.replace(/[.\s]+$/,'')).filter(Boolean).join('. ')+(val('task')||val('actionTools')||val('result')?'.':'')}}
-function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSummary',val('summaryFinal'),'Коротко о себе и своей роли.');setText('pvSkills',val('skills'),'Навыки, подтверждённые опытом.');setText('pvJob',val('job'),'Компания · должность · годы');setText('pvBullet',val('bulletFinal'),'Задача, действия, инструменты и результат.')}
-for(const id of ids){el(id).addEventListener('input',()=>{if(id==='summaryFinal')manualSummary=true;if(id==='bulletFinal')manualBullet=true;if(id!=='summaryFinal'&&id!=='bulletFinal')suggest();save();render()})}
-el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem(storageKey);manualSummary=false;manualBullet=false;render();el('status').textContent='Данные удалены.'});
-function printResume(){el('status').textContent='В окне печати выберите «Сохранить как PDF».';window.print()}
-el('printResume').addEventListener('click',printResume);el('printFloating').addEventListener('click',printResume);
-try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,task:draft.task1,actionTools:[draft.action1,draft.tools1].filter(Boolean).join('; '),result:draft.result1,bulletFinal:draft.bullet1Final};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value});manualSummary=!!draft.summaryFinal;manualBullet=!!(draft.bulletFinal||old.bulletFinal)}catch(e){}suggest();render();
+function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSkills',val('skills'),'Навыки из вакансии.');setText('pvJob',val('job'),'Компания · должность · годы');setText('pvBullet',val('result'),'Ваш результат в цифрах.')}
+ids.forEach(id=>el(id).addEventListener('input',()=>{save();render()}));
+el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem(storageKey);render();el('status').textContent='Данные удалены.'});
+function downloadPdf(){
+ const name=val('person')||'Имя Фамилия',role=val('role')||'Целевая должность',contact=val('contact')||'Город · телефон · почта',skills=val('skills')||'Навыки из вакансии',job=val('job')||'Компания · должность · годы',result=val('result')||'Результаты работы';
+ const doc={pageSize:'A4',pageMargins:[48,52,48,52],content:[
+  {text:name,style:'name'},{text:role,style:'role'},{text:contact,style:'contact'},
+  {text:'КЛЮЧЕВЫЕ НАВЫКИ',style:'section'},{text:skills,margin:[0,0,0,16]},
+  {text:'ОПЫТ И РЕЗУЛЬТАТЫ',style:'section'},{text:job,bold:true,margin:[0,0,0,8]},
+  {ul:[result]}
+ ],styles:{name:{fontSize:21,bold:true,margin:[0,0,0,4]},role:{fontSize:13,margin:[0,0,0,3]},contact:{fontSize:10,color:'#555555',margin:[0,0,0,18]},section:{fontSize:11,bold:true,margin:[0,8,0,10]}},defaultStyle:{font:'Roboto',fontSize:11,lineHeight:1.28,color:'#222222'}};
+ try{pdfMake.createPdf(doc).download('resume.pdf');el('status').textContent='PDF скачивается.'}catch(e){el('status').textContent='Не удалось создать PDF. Обновите страницу и попробуйте ещё раз.'}
+}
+el('printResume').addEventListener('click',downloadPdf);el('printFloating').addEventListener('click',downloadPdf);
+try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,result:draft.result1};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value})}catch(e){}render();
 </script>
 </body>
 </html>
