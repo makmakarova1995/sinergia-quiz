@@ -38,7 +38,7 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <main><div class="wrap">
 <section class="workspace" id="workspace">
 <h2 class="section-title">Заполните резюме</h2>
-<p class="workspace-lead">Укажите роль, навыки из вакансии и результаты работы. Рядом появится готовое резюме.</p>
+<p class="workspace-lead">Укажите роль, навыки из вакансии и результаты работы. Рядом появится черновик для вашего резюме.</p>
 <div class="workspace-grid"><div class="editor">
 <h3>Роль и навыки</h3>
 <label class="field"><span>Должность, на которую вы претендуете</span><small>Если хотите роль выше текущей, напишите её.</small><input id="role" placeholder="Например, финансовый директор"></label>
@@ -49,16 +49,16 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <div id="experienceEntries">
 <div class="experience-entry"><h4>Пример 1</h4>
 <label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · операционный директор · 2022–2026"></label>
-<label class="field"><span>Результаты</span><small>Напишите в цифрах, что изменилось благодаря вам. Подумайте: если бы вы этого не сделали, что ухудшилось бы для компании?</small><textarea id="result" placeholder="Перестроила работу пяти направлений и сократила операционные расходы на 18% за год"></textarea></label>
+<label class="field"><span>Результаты</span><small>Что вы сделали лично, как добились результата и что изменилось в цифрах? Подумайте, что ухудшилось бы без вашей работы.</small><textarea id="result" placeholder="Перестроил работу пяти направлений: ввёл общие KPI и еженедельный контроль бюджета. За год сократил операционные расходы на 18%"></textarea></label>
 </div></div>
 <button class="button-secondary" id="addExperience" type="button">Добавить пример из опыта</button>
 <button class="button-secondary" id="clear" type="button">Очистить мои данные</button>
 <p class="editor-note">Черновик хранится только в этом браузере. Его можно удалить кнопкой выше.</p>
 </div>
-<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div id="pvExperience"><div class="job"><b class="placeholder">Компания · должность · годы</b><p class="bullet placeholder">Ваш результат в цифрах.</p></div></div></article></div>
+<div class="preview-shell"><p class="preview-title">Черновик для вашего резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div id="pvExperience"><div class="job"><b class="placeholder">Компания · должность · годы</b><p class="bullet placeholder">Ваш результат в цифрах.</p></div></div></article></div>
 </div></section>
-<section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подходят к вашему опыту.</li><li>В результате видно, что изменилось благодаря вам.</li></ul></section>
-<section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Пустой шаблон или заполненное резюме скачается одним нажатием.</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<section class="check"><h2>Перенесите в своё резюме</h2><p>Добавьте эти формулировки в раздел «Опыт работы» своего резюме на любой платформе. Так HR будет проще увидеть ваш личный вклад и результаты — шансы получить отклик станут выше.</p><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подходят к вашему опыту.</li><li>В результате видно, что изменилось благодаря вам.</li></ul></section>
+<section class="save-bar"><h2>Сохраните черновик в PDF</h2><p>Скачайте пустой шаблон или заполненный черновик и перенесите формулировки в своё резюме.</p><button class="cta" id="printResume" type="button">Скачать черновик в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
 </div></main>
 <script src="assets/vendor/pdfmake.min.js"></script>
 <script src="assets/vendor/vfs_fonts.js"></script>
@@ -83,7 +83,7 @@ function render(){
 }
 function addExperience(item={}){
  const row=document.createElement('div');row.className='experience-entry extra';
- row.innerHTML='<h4></h4><label class="field"><span>Компания, должность и период</span><input class="extra-job" placeholder="Компания · должность · годы"></label><label class="field"><span>Результаты</span><textarea class="extra-result" placeholder="Что вы изменили и какой результат получили"></textarea></label><button class="button-secondary remove-entry" type="button">Удалить пример</button>';
+ row.innerHTML='<h4></h4><label class="field"><span>Компания, должность и период</span><input class="extra-job" placeholder="Компания · должность · годы"></label><label class="field"><span>Результаты</span><small>Что сделали лично, как и какой результат получили?</small><textarea class="extra-result" placeholder="Опишите действие, способ и результат в цифрах"></textarea></label><button class="button-secondary remove-entry" type="button">Удалить пример</button>';
  row.querySelector('.extra-job').value=typeof item.job==='string'?item.job:'';
  row.querySelector('.extra-result').value=typeof item.result==='string'?item.result:'';
  row.querySelectorAll('input,textarea').forEach(node=>node.addEventListener('input',()=>{save();render()}));
@@ -103,7 +103,7 @@ function downloadPdf(){
   {text:'ОПЫТ И РЕЗУЛЬТАТЫ',style:'section'},
   ...experience.flatMap(item=>[{text:item.job||'Компания · должность · годы',bold:true,margin:[0,0,0,8]},{ul:[item.result||'Результаты работы'],margin:[0,0,0,14]}])
  ],styles:{name:{fontSize:21,bold:true,margin:[0,0,0,4]},role:{fontSize:13,margin:[0,0,0,3]},contact:{fontSize:10,color:'#555555',margin:[0,0,0,18]},section:{fontSize:11,bold:true,margin:[0,8,0,10]}},defaultStyle:{font:'Roboto',fontSize:11,lineHeight:1.28,color:'#222222'}};
- try{pdfMake.createPdf(doc).download('resume.pdf');el('status').textContent='PDF скачивается.'}catch(e){el('status').textContent='Не удалось создать PDF. Обновите страницу и попробуйте ещё раз.'}
+ try{pdfMake.createPdf(doc).download('resume-draft.pdf');el('status').textContent='PDF скачивается.'}catch(e){el('status').textContent='Не удалось создать PDF. Обновите страницу и попробуйте ещё раз.'}
 }
 el('printResume').addEventListener('click',downloadPdf);el('printFloating').addEventListener('click',downloadPdf);
 try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,result:draft.result1};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value});if(Array.isArray(draft.experiences))draft.experiences.forEach(item=>addExperience(item))}catch(e){}render();
