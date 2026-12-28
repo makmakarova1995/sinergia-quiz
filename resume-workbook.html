@@ -29,80 +29,54 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <header class="mast"><div class="wrap"><img src="assets/brand/synergy-business-school-inversion.svg" alt="Школа бизнеса Синергия"></div></header>
 <section class="hero"><div class="wrap">
 <h1>Сделайте опыт продающим в резюме</h1>
-<p class="intro">Заполните поля ниже: сопоставьте резюме с вакансией и покажите свои задачи, навыки и результаты.</p>
+<p class="intro">За несколько минут покажите в резюме роль, навыки и результат своей работы.</p>
 <ul>
-<li>Подберите слова из вакансии для ATS, которые соответствуют вашему опыту.</li>
-<li>Опишите задачи, инструменты и результаты.</li>
-<li>Выделите свой личный вклад и масштаб работы.</li>
+<li>Назовите должность и навыки из вакансии.</li>
+<li>Опишите задачу, свои действия и результат.</li>
 </ul>
 <a class="cta" href="#workspace">Перейти к полям резюме</a>
 </div></section>
 <main><div class="wrap">
 <section class="workspace" id="workspace">
-<h2 class="section-title">Соберите своё резюме</h2>
-<p class="workspace-lead">Заполните поля — резюме появится в предпросмотре. В любой момент его можно сохранить в PDF, даже если вы ещё не всё заполнили.</p>
-<div class="workspace-grid">
-<div class="editor">
-<h3>Роль и контакты</h3>
+<h2 class="section-title">Заполните резюме</h2>
+<p class="workspace-lead">Укажите роль, нужные навыки и один сильный результат. Резюме соберётся рядом с полями. Текст можно поправить перед скачиванием.</p>
+<div class="workspace-grid"><div class="editor">
+<h3>Роль и навыки</h3>
+<label class="field"><span>На какую должность претендуете?</span><input id="role" placeholder="Операционный директор"></label>
+<label class="field"><span>Какие навыки из вакансии у вас есть?</span><small>Пишите только то, что действительно применяли.</small><textarea id="skills" placeholder="Финансовое планирование, управление командой"></textarea></label>
 <label class="field"><span>Имя и фамилия</span><input id="person" autocomplete="name" placeholder="Имя Фамилия"></label>
-<label class="field"><span>Целевая должность</span><small>Используйте название из вакансии, если оно точно описывает вашу роль.</small><input id="role" placeholder="Операционный директор"></label>
 <label class="field"><span>Контакты</span><input id="contact" placeholder="Город · телефон · почта"></label>
-<label class="field"><span>Ключевые навыки из вакансии</span><small>Только те, которыми вы действительно владеете. Разделяйте запятыми.</small><textarea id="skills" placeholder="Финансовое планирование, управление командой, запуск новых направлений"></textarea></label>
-<label class="field"><span>Масштаб работы</span><small>Команда, бюджет, география, число направлений.</small><input id="scope" placeholder="Команда 25 человек, бюджет 120 млн ₽"></label>
-<label class="field"><span>Ваше текущее саммари</span><small>Скопируйте первые 2–4 предложения резюме, если оно уже есть.</small><textarea id="currentSummary"></textarea></label>
-<h3>Опыт и результаты</h3>
-<div class="project"><h4>Проект или место работы 1</h4>
-<label class="field"><span>Компания, должность и период</span><input id="job1" placeholder="Компания · директор направления · 2022–2026"></label>
-<label class="field"><span>Что было до вашей работы?</span><textarea id="before1" placeholder="Исходная ситуация, проблема или показатель"></textarea></label>
-<label class="field"><span>Какая задача стояла?</span><textarea id="task1" placeholder="Сократить время подготовки управленческой отчётности"></textarea></label>
-<label class="field"><span>За что вы отвечали?</span><textarea id="duties1" placeholder="Ваша зона ответственности в этом проекте"></textarea></label>
-<label class="field"><span>Что сделали лично вы?</span><textarea id="action1" placeholder="Перестроила процесс и распределила зоны ответственности"></textarea></label>
-<label class="field"><span>Какие инструменты использовали?</span><input id="tools1" placeholder="BI-система, регламенты, еженедельные сверки"></label>
-<label class="field"><span>Что изменилось?</span><small>Цифра, срок или проверяемый эффект. Ничего не придумывайте.</small><textarea id="result1" placeholder="Срок подготовки отчёта сократился с 10 до 3 дней"></textarea></label>
-<label class="field"><span>Чем подтвердите результат?</span><small>Метрика, отчёт, отзыв или решение руководства. Это поле помогает вам проверить факты и не печатается в резюме.</small><textarea id="proof1"></textarea></label>
+<h3>Один пример из опыта</h3>
+<label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · руководитель направления · 2022–2026"></label>
+<label class="field"><span>Какая задача стояла?</span><textarea id="task" placeholder="Сократить время подготовки отчёта"></textarea></label>
+<label class="field"><span>Что сделали и какими инструментами?</span><textarea id="actionTools" placeholder="Перестроила процесс с помощью BI-системы"></textarea></label>
+<label class="field"><span>Что изменилось?</span><small>Укажите цифру или другой проверяемый результат. Не придумывайте её.</small><textarea id="result" placeholder="Отчёт стал готов за 3 дня вместо 10"></textarea></label>
+<h3>Поправьте готовые формулировки</h3>
+<label class="field"><span>Коротко о себе</span><textarea id="summaryFinal"></textarea></label>
+<label class="field"><span>Результат для раздела «Опыт»</span><textarea id="bulletFinal"></textarea></label>
+<button class="button-secondary" id="clear" type="button">Очистить мои данные</button>
+<p class="editor-note">Черновик хранится только в этом браузере. Его можно удалить кнопкой выше.</p>
 </div>
-<div class="project"><h4>Проект или место работы 2</h4>
-<label class="field"><span>Компания, должность и период</span><input id="job2" placeholder="Компания · должность · годы"></label>
-<label class="field"><span>Что было до вашей работы?</span><textarea id="before2" placeholder="Исходная ситуация, проблема или показатель"></textarea></label>
-<label class="field"><span>Какая задача стояла?</span><textarea id="task2"></textarea></label>
-<label class="field"><span>За что вы отвечали?</span><textarea id="duties2" placeholder="Ваша зона ответственности в этом проекте"></textarea></label>
-<label class="field"><span>Что сделали лично вы?</span><textarea id="action2"></textarea></label>
-<label class="field"><span>Какие инструменты использовали?</span><input id="tools2"></label>
-<label class="field"><span>Что изменилось?</span><textarea id="result2"></textarea></label>
-<label class="field"><span>Чем подтвердите результат?</span><small>Метрика, отчёт, отзыв или решение руководства. Это поле помогает вам проверить факты и не печатается в резюме.</small><textarea id="proof2"></textarea></label>
-</div>
-<div class="form-actions"><button class="button-secondary" id="compose" type="button">Собрать формулировки</button><button class="button-secondary" id="clear" type="button">Очистить мои данные</button></div>
-<h3>Проверьте и поправьте текст</h3>
-<label class="field"><span>Саммари</span><small>Напишите 2–3 предложения о роли, масштабе и сильном результате.</small><textarea id="summaryFinal"></textarea></label>
-<label class="field"><span>Результат 1</span><textarea id="bullet1Final"></textarea></label>
-<label class="field"><span>Результат 2</span><textarea id="bullet2Final"></textarea></label>
-<p class="editor-note">Данные сохраняются только в этом браузере на этом устройстве. После работы их можно удалить кнопкой выше.</p>
-</div>
-<div class="preview-shell"><p class="preview-title">Предпросмотр резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>О себе</h3><p id="pvSummary" class="placeholder">Здесь появится ваше саммари.</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии, которыми вы владеете.</p><h3>Опыт и результаты</h3><div class="job" id="pvJob1"><b></b><span class="period"></span><p class="bullet"></p></div><div class="job" id="pvJob2"><b></b><span class="period"></span><p class="bullet"></p></div></article></div>
-</div>
-</section>
-<h2 class="section-title" id="steps">Два шага к сильному резюме</h2>
-<div class="steps">
-<section class="step"><div class="number">01</div><div><h2>Проверьте резюме по вакансии</h2><p>Выпишите название должности и важные навыки из требований. Добавьте в резюме те формулировки, которые соответствуют вашему реальному опыту.</p><p>Покажите не только название навыка, но и задачу, в которой вы его применяли. Для важного инструмента укажите конкретный проект или место работы.</p></div></section>
-<section class="step"><div class="number">02</div><div><h2>Перепишите опыт через результат</h2><p>Для каждого важного проекта запишите: какая задача стояла, что сделали лично вы, какие инструменты использовали и что изменилось после вашей работы.</p><p class="prompt">Если результат трудно сформулировать, спросите себя: «Что пошло бы хуже для компании, если бы я этого не сделал?»</p><p>Добавьте срок, масштаб или проверяемую цифру, если она есть. Не придумывайте результат.</p></div></section>
-</div>
-<section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Целевая должность и контакты указаны верно.</li><li>Навыки из вакансии подтверждены примерами из опыта.</li><li>В результатах виден ваш личный вклад.</li><li>Цифры и факты можно подтвердить.</li><li>Текст резюме можно выделить и скопировать из итогового PDF.</li></ul></section>
-<section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Можно сохранить пустой шаблон и заполнить позже или скачать уже готовое резюме. В окне печати выберите «Сохранить как PDF».</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<div class="preview-shell"><p class="preview-title">Так будет выглядеть резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>О себе</h3><p id="pvSummary" class="placeholder">Коротко о себе и своей роли.</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки, подтверждённые опытом.</p><h3>Опыт и результаты</h3><div class="job"><b id="pvJob" class="placeholder">Компания · должность · годы</b><p class="bullet placeholder" id="pvBullet">Задача, действия, инструменты и результат.</p></div></article></div>
+</div></section>
+<section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подтверждаются вашим опытом.</li><li>В результате видны ваши действия и их эффект.</li></ul></section>
+<section class="save-bar"><h2>Скачайте резюме в PDF</h2><p>Скачайте пустой шаблон или заполненное резюме. В окне печати выберите «Сохранить как PDF».</p><button class="cta" id="printResume" type="button">Скачать резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
 </div></main>
 <button class="cta download-float" id="printFloating" type="button">Скачать резюме в PDF</button>
 <script>
-const ids=['person','role','contact','skills','scope','currentSummary','job1','before1','task1','duties1','action1','tools1','result1','proof1','job2','before2','task2','duties2','action2','tools2','result2','proof2','summaryFinal','bullet1Final','bullet2Final'];
-const el=id=>document.getElementById(id);const val=id=>el(id).value.trim();
-const save=()=>{try{localStorage.setItem('synergy-resume-draft',JSON.stringify(Object.fromEntries(ids.map(id=>[id,el(id).value]))))}catch(e){}};
-const setText=(id,text,fallback)=>{const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)};
-function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSummary',val('summaryFinal'),'Здесь появится ваше саммари.');setText('pvSkills',val('skills'),'Навыки из вакансии, которыми вы владеете.');for(const n of [1,2]){const job=el('pvJob'+n),title=val('job'+n),bullet=val('bullet'+n+'Final');job.hidden=false;job.querySelector('b').textContent=title||'Компания · должность · годы';job.querySelector('b').classList.toggle('placeholder',!title);job.querySelector('.bullet').textContent=bullet||'Задача, ваши действия, инструменты и результат.';job.querySelector('.bullet').classList.toggle('placeholder',!bullet)}}
-function composeBullet(n){const before=val('before'+n),task=val('task'+n),duties=val('duties'+n),action=val('action'+n),tools=val('tools'+n),result=val('result'+n);if(![before,task,duties,action,tools,result].some(Boolean))return '';const sentence=(label,value)=>value?label+': '+value.replace(/[.\s]+$/,'')+'.':'';return [sentence('Задача',task),sentence('Моя ответственность',duties),sentence('Моё действие',action),sentence('Инструменты',tools),sentence('Было',before),sentence('Результат',result)].filter(Boolean).join(' ')}
-el('compose').addEventListener('click',()=>{const role=val('role'),scope=val('scope'),skills=val('skills'),current=val('currentSummary');if(!val('summaryFinal')){const parts=[role,scope,current|| (skills?('Ключевая экспертиза: '+skills):'')].filter(Boolean);if(parts.length)el('summaryFinal').value=parts.join('. ').replace(/[.\s]+$/,'')+'.'}for(const n of [1,2])if(!val('bullet'+n+'Final'))el('bullet'+n+'Final').value=composeBullet(n);save();render();el('status').textContent='Черновик собран из ваших ответов. Проверьте и поправьте формулировки.'});
-ids.forEach(id=>el(id).addEventListener('input',()=>{save();render()}));
-el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem('synergy-resume-draft');render();el('status').textContent='Данные удалены.'});
-function printResume(){el('status').textContent='В окне печати выберите «Сохранить как PDF». Можно сохранить и пустой шаблон.';window.print()}
+const ids=['role','skills','person','contact','job','task','actionTools','result','summaryFinal','bulletFinal'];
+const el=id=>document.getElementById(id),val=id=>el(id).value.trim();
+const storageKey='synergy-resume-draft';let manualSummary=false,manualBullet=false;
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(ids.map(id=>[id,el(id).value]))))}catch(e){}}
+function setText(id,text,fallback){const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)}
+function suggest(){if(!manualSummary){el('summaryFinal').value=[val('role'),val('skills')?'Навыки: '+val('skills'):''].filter(Boolean).join('. ').replace(/[.\s]+$/,'')+(val('role')||val('skills')?'.':'')}
+if(!manualBullet){el('bulletFinal').value=[val('task')?'Задача: '+val('task'):'',val('actionTools')?'Мои действия и инструменты: '+val('actionTools'):'',val('result')?'Результат: '+val('result'):''].map(x=>x.replace(/[.\s]+$/,'')).filter(Boolean).join('. ')+(val('task')||val('actionTools')||val('result')?'.':'')}}
+function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSummary',val('summaryFinal'),'Коротко о себе и своей роли.');setText('pvSkills',val('skills'),'Навыки, подтверждённые опытом.');setText('pvJob',val('job'),'Компания · должность · годы');setText('pvBullet',val('bulletFinal'),'Задача, действия, инструменты и результат.')}
+for(const id of ids){el(id).addEventListener('input',()=>{if(id==='summaryFinal')manualSummary=true;if(id==='bulletFinal')manualBullet=true;if(id!=='summaryFinal'&&id!=='bulletFinal')suggest();save();render()})}
+el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem(storageKey);manualSummary=false;manualBullet=false;render();el('status').textContent='Данные удалены.'});
+function printResume(){el('status').textContent='В окне печати выберите «Сохранить как PDF».';window.print()}
 el('printResume').addEventListener('click',printResume);el('printFloating').addEventListener('click',printResume);
-try{const draft=JSON.parse(localStorage.getItem('synergy-resume-draft')||'{}');ids.forEach(id=>{if(typeof draft[id]==='string')el(id).value=draft[id]})}catch(e){}render();
+try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,task:draft.task1,actionTools:[draft.action1,draft.tools1].filter(Boolean).join('; '),result:draft.result1,bulletFinal:draft.bullet1Final};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value});manualSummary=!!draft.summaryFinal;manualBullet=!!(draft.bulletFinal||old.bulletFinal)}catch(e){}suggest();render();
 </script>
 </body>
 </html>
