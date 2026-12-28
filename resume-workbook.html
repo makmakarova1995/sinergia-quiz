@@ -17,6 +17,9 @@ a{color:inherit}.wrap{width:min(100% - 40px,1040px);margin:auto}.mast{background
 .cta{display:inline-block;background:var(--red);color:white;text-decoration:none;border:0;border-radius:6px;padding:17px 26px;font-weight:700;font-size:18px;line-height:1.25;text-align:center}.cta:hover{background:#c91019}.cta:focus-visible,a:focus-visible{outline:3px solid #ff7b82;outline-offset:3px}
 main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:26px}.steps{display:grid;gap:0;max-width:880px}.step{display:grid;grid-template-columns:74px 1fr;gap:18px;border-top:1px solid var(--line);padding:26px 0}.step:last-child{border-bottom:1px solid var(--line)}.number{font:500 42px/1 Druk,Arial,sans-serif;color:var(--red)}h2{font-size:23px;line-height:1.2;margin:0 0 10px}.step p{margin:0 0 12px}.step p:last-child{margin:0}.prompt{background:#fff;border-left:4px solid var(--red);padding:16px 18px;font-weight:700;margin-top:12px!important}
 .check{background:#fff;padding:34px;margin-top:60px;border-top:4px solid var(--red)}.check h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.check ul{padding-left:22px;margin:18px 0 0;display:grid;gap:9px}.download{background:var(--dark);color:white;padding:44px;margin-top:28px}.download h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.download p{max-width:640px;margin:0 0 22px;color:#e3e3e3}footer{padding:28px 0;font-size:13px;color:#666}
+.workspace{margin-top:72px}.workspace-lead{max-width:740px;margin:-8px 0 26px}.workspace-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}.editor,.preview-shell{background:#fff;border:1px solid var(--line);padding:26px}.editor h3{margin:28px 0 14px;font-size:21px}.editor h3:first-child{margin-top:0}.field{display:block;margin:0 0 16px}.field span{display:block;font-weight:700;font-size:15px;margin-bottom:6px}.field small{display:block;color:#575757;font-size:13px;margin:0 0 7px}.field input,.field textarea{display:block;width:100%;border:1px solid #aaa;background:#fff;color:var(--ink);border-radius:4px;padding:11px 12px;font:16px/1.45 HelveticaNeueCyr,Arial,sans-serif}.field textarea{min-height:84px;resize:vertical}.field input:focus,.field textarea:focus{outline:2px solid var(--red);outline-offset:1px}.project{padding:18px 0;border-top:1px solid var(--line)}.project h4{margin:0 0 15px;font-size:18px}.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.button-secondary{background:#fff;border:1px solid var(--dark);border-radius:6px;padding:13px 18px;font:700 15px HelveticaNeueCyr,Arial;cursor:pointer}.button-secondary:hover{background:#f3f3f1}.editor-note{font-size:13px;color:#555;margin:12px 0 0}.preview-shell{position:sticky;top:18px;background:#e8e8e4}.preview-title{font-size:14px;font-weight:700;margin:0 0 12px}.resume-preview{background:#fff;min-height:590px;padding:32px;box-shadow:0 3px 14px #00000014;color:#222;font:14px/1.48 Arial,sans-serif;overflow-wrap:anywhere}.resume-preview h2{font:700 25px/1.15 Arial,sans-serif;margin:0 0 4px}.resume-preview .role{font-size:16px;margin:0 0 4px}.resume-preview .contact{font-size:12px;color:#444;margin:0 0 22px}.resume-preview h3{font:700 13px/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:22px 0 9px;border-bottom:1px solid #777;padding-bottom:5px}.resume-preview p{margin:0 0 9px;white-space:pre-wrap}.resume-preview .job{margin:14px 0 0}.resume-preview .job b{display:block}.resume-preview .job .period{color:#555;font-size:12px}.resume-preview .bullet{padding-left:17px;position:relative}.resume-preview .bullet:before{content:'•';position:absolute;left:2px}.placeholder{color:#777!important}.save-bar{background:var(--dark);color:#fff;padding:34px;margin-top:25px}.save-bar h2{font:500 clamp(27px,4vw,38px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}.save-bar p{margin:0 0 20px;max-width:680px}.save-bar .status{color:#fff;margin:12px 0 0;font-size:14px}.save-bar .status:empty{display:none}
+@media(max-width:850px){.workspace-grid{grid-template-columns:1fr}.preview-shell{position:static}}
+@media print{@page{size:A4;margin:16mm}body{background:#fff}.mast,.hero,main>.wrap>.section-title,main>.wrap>.steps,.workspace>h2,.workspace-lead,.editor,.preview-title,.check,.save-bar,footer,.placeholder{display:none!important}main{padding:0}.wrap{width:auto;max-width:none}.workspace{margin:0}.workspace-grid{display:block}.preview-shell{border:0;background:#fff;padding:0}.resume-preview{box-shadow:none;padding:0;min-height:0;font-size:11pt}.resume-preview h2{font-size:22pt}.resume-preview h3{break-after:avoid}.resume-preview .job{break-inside:avoid}}
 @media(max-width:600px){.hero{padding:44px 0 52px}.intro{font-size:18px}.step{grid-template-columns:50px 1fr;gap:10px}.number{font-size:32px}.check,.download{padding:24px}.cta{width:100%}main{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -31,7 +34,7 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <li>Опишите задачи, инструменты и результаты.</li>
 <li>Выделите свой личный вклад и масштаб работы.</li>
 </ul>
-<a class="cta" href="#steps">Как причесать резюме</a>
+<a class="cta" href="#workspace">Начать работу над резюме</a>
 </div></section>
 <main><div class="wrap">
 <h2 class="section-title" id="steps">Два шага к сильному резюме</h2>
@@ -39,9 +42,57 @@ main{padding:68px 0}.section-title{font-size:clamp(30px,4vw,44px);margin-bottom:
 <section class="step"><div class="number">01</div><div><h2>Проверьте резюме по вакансии</h2><p>Выпишите название должности и важные навыки из требований. Добавьте в резюме те формулировки, которые соответствуют вашему реальному опыту.</p><p>Покажите не только название навыка, но и задачу, в которой вы его применяли. Для важного инструмента укажите конкретный проект или место работы.</p></div></section>
 <section class="step"><div class="number">02</div><div><h2>Перепишите опыт через результат</h2><p>Для каждого важного проекта запишите: какая задача стояла, что сделали лично вы, какие инструменты использовали и что изменилось после вашей работы.</p><p class="prompt">Если результат трудно сформулировать, спросите себя: «Что пошло бы хуже для компании, если бы я этого не сделал?»</p><p>Добавьте срок, масштаб или проверяемую цифру, если она есть. Не придумывайте результат.</p></div></section>
 </div>
+<section class="workspace" id="workspace">
+<h2 class="section-title">Соберите своё резюме</h2>
+<p class="workspace-lead">Заполните факты слева. Кнопка «Собрать формулировки» предложит черновик из ваших слов. Исправьте его в полях ниже и проверьте готовую страницу справа.</p>
+<div class="workspace-grid">
+<div class="editor">
+<h3>Роль и контакты</h3>
+<label class="field"><span>Имя и фамилия</span><input id="person" autocomplete="name" placeholder="Имя Фамилия"></label>
+<label class="field"><span>Целевая должность</span><small>Используйте название из вакансии, если оно точно описывает вашу роль.</small><input id="role" placeholder="Операционный директор"></label>
+<label class="field"><span>Контакты</span><input id="contact" placeholder="Город · телефон · почта"></label>
+<label class="field"><span>Ключевые навыки из вакансии</span><small>Только те, которыми вы действительно владеете. Разделяйте запятыми.</small><textarea id="skills" placeholder="Финансовое планирование, управление командой, запуск новых направлений"></textarea></label>
+<label class="field"><span>Масштаб работы</span><small>Команда, бюджет, география, число направлений.</small><input id="scope" placeholder="Команда 25 человек, бюджет 120 млн ₽"></label>
+<h3>Опыт и результаты</h3>
+<div class="project"><h4>Проект или место работы 1</h4>
+<label class="field"><span>Компания, должность и период</span><input id="job1" placeholder="Компания · директор направления · 2022–2026"></label>
+<label class="field"><span>Какая задача стояла?</span><textarea id="task1" placeholder="Сократить время подготовки управленческой отчётности"></textarea></label>
+<label class="field"><span>Что сделали лично вы?</span><textarea id="action1" placeholder="Перестроила процесс и распределила зоны ответственности"></textarea></label>
+<label class="field"><span>Какие инструменты использовали?</span><input id="tools1" placeholder="BI-система, регламенты, еженедельные сверки"></label>
+<label class="field"><span>Что изменилось?</span><small>Цифра, срок или проверяемый эффект. Ничего не придумывайте.</small><textarea id="result1" placeholder="Срок подготовки отчёта сократился с 10 до 3 дней"></textarea></label>
+</div>
+<div class="project"><h4>Проект или место работы 2</h4>
+<label class="field"><span>Компания, должность и период</span><input id="job2" placeholder="Компания · должность · годы"></label>
+<label class="field"><span>Какая задача стояла?</span><textarea id="task2"></textarea></label>
+<label class="field"><span>Что сделали лично вы?</span><textarea id="action2"></textarea></label>
+<label class="field"><span>Какие инструменты использовали?</span><input id="tools2"></label>
+<label class="field"><span>Что изменилось?</span><textarea id="result2"></textarea></label>
+</div>
+<div class="form-actions"><button class="button-secondary" id="compose" type="button">Собрать формулировки</button><button class="button-secondary" id="clear" type="button">Очистить мои данные</button></div>
+<h3>Проверьте и поправьте текст</h3>
+<label class="field"><span>Саммари</span><small>Напишите 2–3 предложения о роли, масштабе и сильном результате.</small><textarea id="summaryFinal"></textarea></label>
+<label class="field"><span>Результат 1</span><textarea id="bullet1Final"></textarea></label>
+<label class="field"><span>Результат 2</span><textarea id="bullet2Final"></textarea></label>
+<p class="editor-note">Данные сохраняются только в этом браузере на этом устройстве. После работы их можно удалить кнопкой выше.</p>
+</div>
+<div class="preview-shell"><p class="preview-title">Предпросмотр резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>О себе</h3><p id="pvSummary" class="placeholder">Здесь появится ваше саммари.</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии, которыми вы владеете.</p><h3>Опыт и результаты</h3><div class="job" id="pvJob1"><b></b><span class="period"></span><p class="bullet"></p></div><div class="job" id="pvJob2"><b></b><span class="period"></span><p class="bullet"></p></div></article></div>
+</div>
+</section>
 <section class="check"><h2>Проверьте перед отправкой</h2><ul><li>Целевая должность и контакты указаны верно.</li><li>Навыки из вакансии подтверждены примерами из опыта.</li><li>В результатах виден ваш личный вклад.</li><li>Цифры и факты можно подтвердить.</li><li>Текст резюме можно выделить и скопировать из итогового PDF.</li></ul></section>
-<section class="download"><h2>Пройдите шаги на своём опыте</h2><p>В рабочей тетради есть вопросы для двух проектов, место для новых формулировок и проверка ключевых слов перед отправкой.</p><a class="cta" href="assets/resume-leader-workbook.pdf" download>Скачать рабочую тетрадь для резюме</a></section>
+<section class="save-bar"><h2>Сохраните готовое резюме</h2><p>Проверьте предпросмотр. Кнопка откроет печать браузера: выберите «Сохранить как PDF».</p><button class="cta" id="printResume" type="button">Сохранить резюме в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
 </div></main>
-<footer><div class="wrap">Школа бизнеса «Синергия» · Рекомендации помогают сделать опыт понятнее, но не гарантируют прохождение автоматического отбора.</div></footer>
+<script>
+const ids=['person','role','contact','skills','scope','job1','task1','action1','tools1','result1','job2','task2','action2','tools2','result2','summaryFinal','bullet1Final','bullet2Final'];
+const el=id=>document.getElementById(id);const val=id=>el(id).value.trim();
+const save=()=>{try{localStorage.setItem('synergy-resume-draft',JSON.stringify(Object.fromEntries(ids.map(id=>[id,el(id).value]))))}catch(e){}};
+const setText=(id,text,fallback)=>{const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)};
+function render(){setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSummary',val('summaryFinal'),'Здесь появится ваше саммари.');setText('pvSkills',val('skills'),'Навыки из вакансии, которыми вы владеете.');for(const n of [1,2]){const job=el('pvJob'+n),title=val('job'+n),bullet=val('bullet'+n+'Final');job.hidden=!title&&!bullet;job.querySelector('b').textContent=title;job.querySelector('.bullet').textContent=bullet;job.querySelector('.bullet').hidden=!bullet}}
+function composeBullet(n){const task=val('task'+n),action=val('action'+n),tools=val('tools'+n),result=val('result'+n);if(!action&&!result)return '';let s=action||('Работал над задачей: '+task);s=s.replace(/[.\s]+$/,'');if(tools)s+=' с использованием '+tools;s+='.';if(result)s+=' Результат: '+result.replace(/[.\s]+$/,'')+'.';return s}
+el('compose').addEventListener('click',()=>{const role=val('role'),scope=val('scope'),skills=val('skills');if(!val('summaryFinal'))el('summaryFinal').value=[role,scope,skills?('Ключевая экспертиза: '+skills):''].filter(Boolean).join('. ').replace(/[.\s]+$/,'')+'.';for(const n of [1,2])if(!val('bullet'+n+'Final'))el('bullet'+n+'Final').value=composeBullet(n);save();render();el('status').textContent='Черновик собран из ваших ответов. Проверьте и поправьте формулировки.'});
+ids.forEach(id=>el(id).addEventListener('input',()=>{save();render()}));
+el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');localStorage.removeItem('synergy-resume-draft');render();el('status').textContent='Данные удалены.'});
+el('printResume').addEventListener('click',()=>{const missing=[['person','имя'],['role','целевую должность'],['contact','контакты'],['skills','навыки из вакансии'],['summaryFinal','саммари']].filter(([id])=>!val(id)).map(([,name])=>name);if(!val('bullet1Final')&&!val('bullet2Final'))missing.push('хотя бы один результат');if(missing.length){el('status').textContent='Перед сохранением добавьте: '+missing.join(', ')+'.';return}el('status').textContent='В окне печати выберите «Сохранить как PDF».';window.print()});
+try{const draft=JSON.parse(localStorage.getItem('synergy-resume-draft')||'{}');ids.forEach(id=>{if(typeof draft[id]==='string')el(id).value=draft[id]})}catch(e){}render();
+</script>
 </body>
 </html>
