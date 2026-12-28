@@ -1,0 +1,146 @@
+<!-- Вставьте этот блок целиком в HTML-блок T123. CRM: syn.su; Enkod не подключён. -->
+<style>
+
+@font-face{font-family:Druk;src:url('https://static.tildacdn.com/tild3966-3332-4138-b662-373937366531/Druk_Cyr_Medium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:HelveticaNeueCyr;src:url('https://static.tildacdn.com/tild3864-3932-4235-b138-376533646139/HelveticaNeueCyr-Rom.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:HelveticaNeueCyr;src:url('https://static.tildacdn.com/tild6232-6461-4632-b937-646336333262/HelveticaNeueCyr-Bol.woff') format('woff');font-weight:700;font-display:swap}
+#synergy-resume-workbook{--dark:#202020;--ink:#262626;--red:#ed131c;--paper:#f3f3f1;--line:#d7d7d3}
+#synergy-resume-workbook *{box-sizing:border-box}#synergy-resume-workbook{scroll-behavior:smooth}#synergy-resume-workbook{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 HelveticaNeueCyr,Arial,sans-serif}
+#synergy-resume-workbook a{color:inherit}#synergy-resume-workbook .wrap{width:min(100% - 40px,1040px);margin:auto}#synergy-resume-workbook .mast{background:var(--dark);padding:22px 0;border-bottom:3px solid var(--red)}#synergy-resume-workbook .mast img{display:block;width:178px;height:auto}
+#synergy-resume-workbook .hero{background:var(--dark);color:white;padding:64px 0 70px}#synergy-resume-workbook .hero h1,#synergy-resume-workbook .section-title{font:500 clamp(36px,6vw,64px)/1.07 Druk,Arial,sans-serif;text-transform:uppercase;letter-spacing:.005em;margin:0;text-wrap:balance}#synergy-resume-workbook .hero h1{max-width:880px}#synergy-resume-workbook .intro{font-size:21px;max-width:750px;margin:24px 0 28px}#synergy-resume-workbook .hero ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;max-width:800px}#synergy-resume-workbook .hero li{display:flex;gap:14px;align-items:flex-start}#synergy-resume-workbook .hero li:before{content:'✓';color:var(--red);font-weight:700;font-size:23px;line-height:1}#synergy-resume-workbook .hero .cta{margin-top:34px}
+#synergy-resume-workbook .cta{display:inline-block;background:var(--red);color:white;text-decoration:none;border:0;border-radius:6px;padding:17px 26px;font-weight:700;font-size:18px;line-height:1.25;text-align:center}#synergy-resume-workbook .cta:hover{background:#c91019}#synergy-resume-workbook .cta:focus-visible,#synergy-resume-workbook a:focus-visible{outline:3px solid #ff7b82;outline-offset:3px}
+#synergy-resume-workbook main{padding:68px 0}#synergy-resume-workbook .section-title{font-size:clamp(30px,4vw,44px);margin-bottom:26px}#synergy-resume-workbook .steps{display:grid;gap:0;max-width:880px}#synergy-resume-workbook .step{display:grid;grid-template-columns:74px 1fr;gap:18px;border-top:1px solid var(--line);padding:26px 0}#synergy-resume-workbook .step:last-child{border-bottom:1px solid var(--line)}#synergy-resume-workbook .number{font:500 42px/1 Druk,Arial,sans-serif;color:var(--red)}#synergy-resume-workbook h2{font-size:23px;line-height:1.2;margin:0 0 10px}#synergy-resume-workbook .step p{margin:0 0 12px}#synergy-resume-workbook .step p:last-child{margin:0}#synergy-resume-workbook .prompt{background:#fff;border-left:4px solid var(--red);padding:16px 18px;font-weight:700;margin-top:12px!important}
+#synergy-resume-workbook .check{background:#fff;padding:34px;margin-top:60px;border-top:4px solid var(--red)}#synergy-resume-workbook .check h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}#synergy-resume-workbook .check ul{padding-left:22px;margin:18px 0 0;display:grid;gap:9px}#synergy-resume-workbook .download{background:var(--dark);color:white;padding:44px;margin-top:28px}#synergy-resume-workbook .download h2{font:500 clamp(28px,4vw,40px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}#synergy-resume-workbook .download p{max-width:640px;margin:0 0 22px;color:#e3e3e3}#synergy-resume-workbook footer{padding:28px 0;font-size:13px;color:#666}
+#synergy-resume-workbook .workspace{margin-top:0}#synergy-resume-workbook .workspace+.section-title{margin-top:72px}#synergy-resume-workbook .workspace-lead{max-width:740px;margin:-8px 0 26px}#synergy-resume-workbook .workspace-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}#synergy-resume-workbook .editor,#synergy-resume-workbook .preview-shell{background:#fff;border:1px solid var(--line);padding:26px}#synergy-resume-workbook .editor h3{margin:28px 0 14px;font-size:21px}#synergy-resume-workbook .editor h3:first-child{margin-top:0}#synergy-resume-workbook .field{display:block;margin:0 0 16px}#synergy-resume-workbook .field span{display:block;font-weight:700;font-size:15px;margin-bottom:6px}#synergy-resume-workbook .field small{display:block;color:#575757;font-size:13px;margin:0 0 7px}#synergy-resume-workbook .field input,#synergy-resume-workbook .field textarea{display:block;width:100%;border:1px solid #aaa;background:#fff;color:var(--ink);border-radius:4px;padding:11px 12px;font:16px/1.45 HelveticaNeueCyr,Arial,sans-serif}#synergy-resume-workbook .field textarea{min-height:84px;resize:vertical}#synergy-resume-workbook .field input:focus,#synergy-resume-workbook .field textarea:focus{outline:2px solid var(--red);outline-offset:1px}#synergy-resume-workbook .project{padding:18px 0;border-top:1px solid var(--line)}#synergy-resume-workbook .project h4{margin:0 0 15px;font-size:18px}#synergy-resume-workbook .form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}#synergy-resume-workbook .button-secondary{background:#fff;border:1px solid var(--dark);border-radius:6px;padding:13px 18px;font:700 15px HelveticaNeueCyr,Arial;cursor:pointer}#synergy-resume-workbook .button-secondary:hover{background:#f3f3f1}#synergy-resume-workbook .editor-note{font-size:13px;color:#555;margin:12px 0 0}#synergy-resume-workbook .preview-shell{position:sticky;top:18px;background:#e8e8e4}#synergy-resume-workbook .preview-title{font-size:14px;font-weight:700;margin:0 0 12px}#synergy-resume-workbook .resume-preview{background:#fff;min-height:590px;padding:32px;box-shadow:0 3px 14px #00000014;color:#222;font:14px/1.48 Arial,sans-serif;overflow-wrap:anywhere}#synergy-resume-workbook .resume-preview h2{font:700 25px/1.15 Arial,sans-serif;margin:0 0 4px}#synergy-resume-workbook .resume-preview .role{font-size:16px;margin:0 0 4px}#synergy-resume-workbook .resume-preview .contact{font-size:12px;color:#444;margin:0 0 22px}#synergy-resume-workbook .resume-preview h3{font:700 13px/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:22px 0 9px;border-bottom:1px solid #777;padding-bottom:5px}#synergy-resume-workbook .resume-preview p{margin:0 0 9px;white-space:pre-wrap}#synergy-resume-workbook .resume-preview .job{margin:14px 0 0}#synergy-resume-workbook .resume-preview .job b{display:block}#synergy-resume-workbook .resume-preview .job .period{color:#555;font-size:12px}#synergy-resume-workbook .resume-preview .bullet{padding-left:17px;position:relative}#synergy-resume-workbook .resume-preview .bullet:before{content:'•';position:absolute;left:2px}#synergy-resume-workbook .placeholder{color:#777!important}#synergy-resume-workbook .save-bar{background:var(--dark);color:#fff;padding:34px;margin-top:25px}#synergy-resume-workbook .save-bar h2{font:500 clamp(27px,4vw,38px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase}#synergy-resume-workbook .save-bar p{margin:0 0 20px;max-width:680px}#synergy-resume-workbook .save-bar .status{color:#fff;margin:12px 0 0;font-size:14px}#synergy-resume-workbook .save-bar .status:empty{display:none}
+#synergy-resume-workbook .mast{position:sticky;top:0;z-index:10}#synergy-resume-workbook .mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}#synergy-resume-workbook .download-top{background:var(--red);color:#fff;border:0;border-radius:4px;padding:11px 16px;font:700 15px HelveticaNeueCyr,Arial,sans-serif;cursor:pointer;white-space:nowrap}#synergy-resume-workbook .download-top:hover{background:#c91019}#synergy-resume-workbook .download-top:focus-visible{outline:3px solid #ff7b82;outline-offset:3px}
+#synergy-resume-workbook .experience-entry{border-top:1px solid var(--line);padding:16px 0 4px}#synergy-resume-workbook .experience-entry h4{margin:0 0 14px;font-size:17px}#synergy-resume-workbook .experience-entry .remove-entry{margin:0 0 12px}#synergy-resume-workbook .editor #addExperience{margin:4px 10px 12px 0}
+#synergy-resume-workbook .check .cta{margin-top:24px}#synergy-resume-workbook .copy-status{font-size:14px;margin:10px 0 0}#synergy-resume-workbook .copy-status:empty{display:none}
+#synergy-resume-workbook .career-form{background:#fff;border-top:4px solid var(--red);padding:36px;margin-top:28px}#synergy-resume-workbook .career-form h2{font:500 clamp(29px,4vw,42px)/1.1 Druk,Arial,sans-serif;text-transform:uppercase;margin:0 0 12px}#synergy-resume-workbook .career-form>p{max-width:760px;margin:0 0 24px}#synergy-resume-workbook .career-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#synergy-resume-workbook .career-form .field input{margin:0}#synergy-resume-workbook .career-consent{display:flex;align-items:flex-start;gap:12px;max-width:760px;margin:10px 0 22px;font-size:14px;line-height:1.45}#synergy-resume-workbook .career-consent input{width:20px;height:20px;flex:none;margin:2px 0 0;accent-color:var(--red)}#synergy-resume-workbook .career-consent a{text-decoration:underline}#synergy-resume-workbook .career-form .cta{cursor:pointer}#synergy-resume-workbook .career-form .cta:disabled{opacity:.6;cursor:wait}#synergy-resume-workbook .form-status{font-size:15px;margin:12px 0 0}#synergy-resume-workbook .form-status:empty{display:none}
+#synergy-resume-workbook .sy-legal-footer{background:#171717;color:#dedede;padding:30px 24px;font:15px/1.5 Arial,sans-serif}#synergy-resume-workbook .sy-legal-footer__inner{max-width:1040px;margin:auto;display:flex;gap:24px;justify-content:space-between;align-items:flex-end}#synergy-resume-workbook .sy-legal-footer p{margin:0;max-width:720px}#synergy-resume-workbook .sy-legal-footer a{color:#fff;text-decoration:underline;flex-shrink:0}
+@media(max-width:850px){#synergy-resume-workbook .workspace-grid{grid-template-columns:1fr}#synergy-resume-workbook .preview-shell{position:static}}
+@media(max-width:700px){#synergy-resume-workbook .career-fields{grid-template-columns:1fr}}
+@media(max-width:640px){#synergy-resume-workbook .sy-legal-footer__inner{display:block}#synergy-resume-workbook .sy-legal-footer a{display:inline-block;margin-top:18px}}
+@media(max-width:600px){#synergy-resume-workbook .mast{padding:14px 0}#synergy-resume-workbook .mast img{width:142px}#synergy-resume-workbook .download-top{font-size:13px;padding:10px 12px}#synergy-resume-workbook .hero{padding:22px 0 26px}#synergy-resume-workbook .hero h1{font-size:34px}#synergy-resume-workbook .intro{font-size:17px;margin:14px 0 16px}#synergy-resume-workbook .hero ul{gap:6px;font-size:15px}#synergy-resume-workbook .hero .cta{margin-top:20px;padding:13px 18px}#synergy-resume-workbook .step{grid-template-columns:50px 1fr;gap:10px}#synergy-resume-workbook .number{font-size:32px}#synergy-resume-workbook .check,#synergy-resume-workbook .download{padding:24px}#synergy-resume-workbook .cta{width:100%}#synergy-resume-workbook main{padding:28px 0}}
+@media(prefers-reduced-motion:reduce){#synergy-resume-workbook{scroll-behavior:auto}}
+
+</style>
+<div id="synergy-resume-workbook">
+<header class="mast"><div class="wrap"><img src="https://makmakarova1995.github.io/sinergia-quiz/assets/brand/synergy-business-school-inversion.svg" alt="Школа бизнеса Синергия"><button class="download-top" id="printFloating" type="button">Скачать PDF</button></div></header>
+<section class="hero"><div class="wrap">
+<h1>Сделайте опыт продающим в резюме</h1>
+<p class="intro">За несколько минут покажите в резюме роль, навыки и результат своей работы.</p>
+<ul>
+<li>Назовите должность и навыки из вакансии.</li>
+<li>Покажите свой результат в цифрах.</li>
+</ul>
+</div></section>
+<main><div class="wrap">
+<section class="workspace" id="workspace">
+<h2 class="section-title">Заполните резюме</h2>
+<p class="workspace-lead">Укажите роль, навыки из вакансии и результаты работы. Рядом появится черновик для вашего резюме.</p>
+<div class="workspace-grid"><div class="editor">
+<h3>Роль и навыки</h3>
+<label class="field"><span>Должность, на которую вы претендуете</span><small>Если хотите роль выше текущей, напишите её.</small><input id="role" placeholder="Например, финансовый директор"></label>
+<label class="field"><span>Какие навыки из вакансии у вас есть?</span><small>Возьмите навыки из первых пунктов вакансии, которые у вас есть. Ниже покажите, в каких задачах вы их применяли.</small><textarea id="skills" placeholder="Финансовое планирование, управление командой"></textarea></label>
+<label class="field"><span>Имя и фамилия</span><input id="person" autocomplete="name" placeholder="Имя Фамилия"></label>
+<label class="field"><span>Контакты</span><input id="contact" placeholder="Город · телефон · почта"></label>
+<h3>Примеры из опыта</h3>
+<div id="experienceEntries">
+<div class="experience-entry"><h4>Пример 1</h4>
+<label class="field"><span>Компания, должность и период</span><input id="job" placeholder="Компания · операционный директор · 2022–2026"></label>
+<label class="field"><span>Результаты</span><small>Что вы сделали лично, как добились результата и что изменилось в цифрах? Подумайте, что ухудшилось бы без вашей работы.</small><textarea id="result" placeholder="Перестроил работу пяти направлений: ввёл общие KPI и еженедельный контроль бюджета. За год сократил операционные расходы на 18%"></textarea></label>
+</div></div>
+<button class="button-secondary" id="addExperience" type="button">Добавить пример из опыта</button>
+<button class="button-secondary" id="clear" type="button">Очистить мои данные</button>
+<p class="editor-note">Черновик хранится только в этом браузере. Его можно удалить кнопкой выше.</p>
+</div>
+<div class="preview-shell"><p class="preview-title">Черновик для вашего резюме</p><article class="resume-preview" id="resumePreview"><h2 id="pvName" class="placeholder">Имя Фамилия</h2><p id="pvRole" class="role placeholder">Целевая должность</p><p id="pvContact" class="contact placeholder">Контакты</p><h3>Ключевые навыки</h3><p id="pvSkills" class="placeholder">Навыки из вакансии.</p><h3>Опыт и результаты</h3><div id="pvExperience"><div class="job"><b class="placeholder">Компания · должность · годы</b><p class="bullet placeholder">Ваш результат в цифрах.</p></div></div></article></div>
+</div></section>
+<section class="check"><h2>Перенесите в своё резюме</h2><p>Добавьте эти формулировки в раздел «Опыт работы» своего резюме на любой платформе. Так HR будет проще увидеть ваш личный вклад и результаты — шансы получить отклик станут выше.</p><ul><li>Название должности и контакты указаны верно.</li><li>Навыки из вакансии подходят к вашему опыту.</li><li>В результате видно, что изменилось благодаря вам.</li></ul><button class="cta" id="copyExperience" type="button">Скопировать опыт</button><p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p></section>
+<section class="save-bar"><h2>Сохраните черновик в PDF</h2><p>Скачайте пустой шаблон или заполненный черновик и перенесите формулировки в своё резюме.</p><button class="cta" id="printResume" type="button">Скачать черновик в PDF</button><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<section class="career-form" id="careerForm"><h2>Разберите следующий шаг в карьере</h2><p>Запишитесь на разбор карьеры: обсудим вашу цель, какие компетенции стоит усилить и как MBA может помочь перейти на следующую роль.</p><form id="consultationForm" novalidate><div class="career-fields"><label class="field"><span>Имя</span><input id="leadName" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></label><label class="field"><span>Телефон</span><input id="leadPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label><label class="field"><span>Почта</span><input id="leadEmail" name="email" type="email" autocomplete="email" placeholder="you@company.ru" required></label></div><label class="career-consent"><input id="leadConsent" name="privacy_consent" type="checkbox" required><span>Соглашаюсь с обработкой персональных данных по <a href="https://synergyemba.ru/privacypolicy" target="_blank" rel="noopener noreferrer">Политике конфиденциальности</a>.</span></label><button class="cta" id="leadSubmit" type="submit">Записаться на разбор карьеры</button><p class="form-status" id="formStatus" role="status" aria-live="polite"></p></form></section>
+</div></main>
+<footer class="sy-legal-footer"><div class="sy-legal-footer__inner"><p>Вся представленная на сайте информация носит исключительно информационно-справочный характер и ни при каких условиях не является публичной офертой, определяемой положениями статьи 437 Гражданского кодекса Российской Федерации (за исключением случаев, прямо указанных на сайте). За получением подробной информации об условиях обучения и оказания иных услуг вы можете обратиться к менеджерам Школы Бизнеса «Синергия».</p><a href="https://synergyemba.ru/privacypolicy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a></div></footer>
+</div>
+<script src="https://makmakarova1995.github.io/sinergia-quiz/assets/vendor/pdfmake.min.js"></script>
+<script src="https://makmakarova1995.github.io/sinergia-quiz/assets/vendor/vfs_fonts.js"></script>
+<script>
+(()=>{
+const root=document.getElementById('synergy-resume-workbook');
+const ids=['role','skills','person','contact','job','result'];
+const el=id=>root.querySelector('#'+id),val=id=>el(id).value.trim();
+const storageKey='synergy-resume-draft';
+const extraEntries=()=>[...root.querySelectorAll('.experience-entry.extra')];
+const entries=()=>[{job:val('job'),result:val('result')},...extraEntries().map(node=>({job:node.querySelector('.extra-job').value.trim(),result:node.querySelector('.extra-result').value.trim()}))];
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({...Object.fromEntries(ids.map(id=>[id,el(id).value])),experiences:entries().slice(1)}))}catch(e){}}
+function setText(id,text,fallback){const node=el(id);node.textContent=text||fallback;node.classList.toggle('placeholder',!text)}
+function activeEntries(){return entries().filter(item=>item.job||item.result)}
+function render(){
+ setText('pvName',val('person'),'Имя Фамилия');setText('pvRole',val('role'),'Целевая должность');setText('pvContact',val('contact'),'Контакты');setText('pvSkills',val('skills'),'Навыки из вакансии.');
+ const list=activeEntries();if(!list.length)list.push({job:'',result:''});
+ el('pvExperience').replaceChildren(...list.map(item=>{
+  const row=document.createElement('div'),job=document.createElement('b'),result=document.createElement('p');row.className='job';
+  job.textContent=item.job||'Компания · должность · годы';job.classList.toggle('placeholder',!item.job);
+  result.textContent=item.result||'Ваш результат в цифрах.';result.className='bullet'+(item.result?'':' placeholder');
+  row.append(job,result);return row;
+ }));
+}
+function addExperience(item={}){
+ const row=document.createElement('div');row.className='experience-entry extra';
+ row.innerHTML='<h4></h4><label class="field"><span>Компания, должность и период</span><input class="extra-job" placeholder="Компания · должность · годы"></label><label class="field"><span>Результаты</span><small>Что сделали лично, как и какой результат получили?</small><textarea class="extra-result" placeholder="Опишите действие, способ и результат в цифрах"></textarea></label><button class="button-secondary remove-entry" type="button">Удалить пример</button>';
+ row.querySelector('.extra-job').value=typeof item.job==='string'?item.job:'';
+ row.querySelector('.extra-result').value=typeof item.result==='string'?item.result:'';
+ row.querySelectorAll('input,textarea').forEach(node=>node.addEventListener('input',()=>{save();render()}));
+ row.querySelector('.remove-entry').addEventListener('click',()=>{row.remove();numberEntries();save();render()});
+ el('experienceEntries').append(row);numberEntries();return row;
+}
+function numberEntries(){[...root.querySelectorAll('.experience-entry h4')].forEach((node,index)=>node.textContent='Пример '+(index+1))}
+ids.forEach(id=>el(id).addEventListener('input',()=>{save();render()}));
+el('addExperience').addEventListener('click',()=>{const row=addExperience();save();render();row.querySelector('.extra-job').focus()});
+el('clear').addEventListener('click',()=>{if(!confirm('Удалить все введённые данные с этого устройства?'))return;ids.forEach(id=>el(id).value='');extraEntries().forEach(node=>node.remove());localStorage.removeItem(storageKey);render();el('status').textContent='Данные удалены.'});
+function downloadPdf(){
+ const name=val('person')||'Имя Фамилия',role=val('role')||'Целевая должность',contact=val('contact')||'Город · телефон · почта',skills=val('skills')||'Навыки из вакансии';
+ const experience=activeEntries();if(!experience.length)experience.push({job:'Компания · должность · годы',result:'Результаты работы'});
+ const doc={pageSize:'A4',pageMargins:[48,52,48,52],content:[
+  {text:name,style:'name'},{text:role,style:'role'},{text:contact,style:'contact'},
+  {text:'КЛЮЧЕВЫЕ НАВЫКИ',style:'section'},{text:skills,margin:[0,0,0,16]},
+  {text:'ОПЫТ И РЕЗУЛЬТАТЫ',style:'section'},
+  ...experience.flatMap(item=>[{text:item.job||'Компания · должность · годы',bold:true,margin:[0,0,0,8]},{ul:[item.result||'Результаты работы'],margin:[0,0,0,14]}])
+ ],styles:{name:{fontSize:21,bold:true,margin:[0,0,0,4]},role:{fontSize:13,margin:[0,0,0,3]},contact:{fontSize:10,color:'#555555',margin:[0,0,0,18]},section:{fontSize:11,bold:true,margin:[0,8,0,10]}},defaultStyle:{font:'Roboto',fontSize:11,lineHeight:1.28,color:'#222222'}};
+ try{pdfMake.createPdf(doc).download('resume-draft.pdf');el('status').textContent='PDF скачивается.'}catch(e){el('status').textContent='Не удалось создать PDF. Обновите страницу и попробуйте ещё раз.'}
+}
+el('printResume').addEventListener('click',downloadPdf);el('printFloating').addEventListener('click',downloadPdf);
+el('copyExperience').addEventListener('click',async()=>{
+ const content=activeEntries().map(item=>[item.job,item.result].filter(Boolean).join('\n')).join('\n\n');
+ if(!content){el('copyStatus').textContent='Сначала заполните хотя бы один пример опыта.';return}
+ try{
+  if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(content);
+  else{const box=document.createElement('textarea');box.value=content;document.body.append(box);box.select();const copied=document.execCommand('copy');box.remove();if(!copied)throw new Error('copy failed')}
+  el('copyStatus').textContent='Опыт скопирован. Вставьте его в своё резюме.';
+ }catch(e){el('copyStatus').textContent='Не удалось скопировать. Выделите текст в черновике и скопируйте вручную.'}
+});
+el('consultationForm').addEventListener('submit',async event=>{
+ event.preventDefault();
+ const name=val('leadName'),email=val('leadEmail'),status=el('formStatus'),button=el('leadSubmit');
+ let phone=val('leadPhone').replace(/\D/g,'');
+ if(phone.length===10)phone='7'+phone;
+ if(phone.length===11&&phone[0]==='8')phone='7'+phone.slice(1);
+ if(!/^[A-Za-zА-Яа-яЁё]+(?:[ '\u2019-][A-Za-zА-Яа-яЁё]+)*$/.test(name)){status.textContent='Укажите имя буквами, без цифр.';el('leadName').focus();return}
+ if(!/^7\d{10}$/.test(phone)){status.textContent='Укажите номер телефона: +7 и 10 цифр.';el('leadPhone').focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Укажите корректный адрес электронной почты.';el('leadEmail').focus();return}
+ if(!el('leadConsent').checked){status.textContent='Подтвердите согласие с политикой конфиденциальности.';el('leadConsent').focus();return}
+ if(button.disabled)return;
+ button.disabled=true;status.textContent='Отправляем заявку…';
+ try{
+  const data=new URLSearchParams({name,phone,email,land:'mak-mba',unit:'lead'});
+  const response=await fetch('https://syn.su/lander.php?r=land/index',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data});
+  const result=await response.text();
+  if(!response.ok||/не\s*отправлен|ошибк|спам|error/i.test(result))throw new Error('CRM rejected request');
+  status.textContent='Заявка отправлена. Свяжемся с вами для записи на разбор.';
+  el('consultationForm').reset();
+ }catch(error){status.textContent='Не удалось отправить заявку. Проверьте данные и попробуйте ещё раз.'}
+ finally{button.disabled=false}
+});
+try{const draft=JSON.parse(localStorage.getItem(storageKey)||'{}');const old={job:draft.job1,result:draft.result1};ids.forEach(id=>{const value=draft[id]??old[id];if(typeof value==='string')el(id).value=value});if(Array.isArray(draft.experiences))draft.experiences.forEach(item=>addExperience(item))}catch(e){}render();
+})();
+</script>
